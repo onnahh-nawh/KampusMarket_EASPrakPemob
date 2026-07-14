@@ -153,8 +153,8 @@ Semua data bersumber dari **DummyJSON** (tidak perlu backend sendiri):
 
 1. **Clone repository**
    ```bash
-   git clone https://github.com/username/kampusmarket.git
-   cd kampusmarket
+   git clone https://github.com/onnahh-nawh/KampusMarket_EASPrakPemob.git
+   cd KampusMarket
    ```
 
 2. **Install dependencies**
@@ -181,20 +181,6 @@ Semua data bersumber dari **DummyJSON** (tidak perlu backend sendiri):
    - Username: `emilys`
    - Password: `emilyspass`
 
----
-
-## Bobot Penilaian
-
-| Aspek | Bobot | Status |
-|-------|-------|--------|
-| Layout & Komponen (Flexbox, 5 reusable components) | 25% | ✅ |
-| Lists & State Management (FlatList, Hooks, Context) | 25% | ✅ |
-| Form & Navigasi (Validasi, Stack + Bottom Tab) | 30% | ✅ |
-| Networking & API (Axios, Loading/Success/Error) | 15% | ✅ |
-| Kualitas Kode & Git | 5% | ✅ |
-| **Total** | **100%** | ✅ |
-
----
 
 ## Lisensi
 
